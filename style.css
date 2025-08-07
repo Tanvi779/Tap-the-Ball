@@ -1,0 +1,79 @@
+/* style.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: #0f0f1a;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; /* center within main */
+  gap: 1rem;
+}
+
+canvas {
+  background-color: #1a1a2e;
+  border: 2px solid #333;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #00000066;
+  display: block;
+}
+
+#status {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2rem;
+  color: gold;
+  padding: 15px 25px;
+  background-color: rgba(0, 0, 0, 0.7);
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  z-index: 10;
+  display: none;
+}
+
+
+/* Buttons Container */
+.controls {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Buttons */
+.controls button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background-color: gold;
+  color: #0f0f1a;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.controls button:hover {
+  background-color: rgb(255, 236, 129);
+  transform: scale(1.05);
+}
+
+.controls button:active {
+  transform: scale(0.97);
+}
